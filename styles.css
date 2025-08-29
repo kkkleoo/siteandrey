@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;700&display=swap');
+
+:root{
+  --terra:#7a5a31;
+  --bronze:#b78b4a;
+  --fundo:#0f1112;
+  --texto:#f7f3ee;
+}
+
+/* reset */
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:'Montserrat',sans-serif;background:var(--fundo);color:var(--texto)}
+
+/* header */
+.cabecalho{background:linear-gradient(90deg, rgba(0,0,0,.6), transparent);border-bottom:2px solid rgba(255,255,255,.04)}
+.nav .nav-link{color:var(--texto);font-weight:700}
+
+/* hero - imagem de fundo estilo aventura */
+.hero{
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;padding:3rem 2rem;border-radius:16px;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.75)),
+    url('img/fundo.jpg') center/cover no-repeat;
+}
+.titulo{font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,3.6rem);color:var(--bronze)}
+.lead{opacity:.95}
+.btn-cta{background:var(--bronze);border:none;color:#081010;padding:.9rem 1.2rem;border-radius:999px;font-weight:800}
+
+/* blocos */
+.bloco{margin:3.5rem 0}
+.lista-destaques{padding-left:1.2rem}
+#galeria{background:rgba(255,255,255,.02);padding:1.5rem;border-radius:12px}
+
+/* form */
+.maxw{max-width:760px}
+.card-form{background:rgba(255,255,255,.03);border-radius:12px;border:1px solid rgba(255,255,255,.04)}
+.form-control{background:#141414;border:none;color:var(--texto)}
+
+/* acessibilidade */
+#acessibilidade{position:fixed;right:20px;bottom:20px;z-index:1200}
+#botao-acessibilidade{background:var(--bronze);color:#081010;border:none;border-radius:50%;width:48px;height:48px;font-size:20px;box-shadow:0 8px 20px rgba(0,0,0,.5);transition:transform .3s}
+#botao-acessibilidade.rotacao-botao{transform:rotate(180deg)}
+.lista-acessibilidade{display:none;list-style:none;margin-top:8px;padding:8px;background:rgba(0,0,0,.85);border-radius:10px}
+.lista-acessibilidade li{margin:6px 0}
+.lista-acessibilidade button{width:100%;padding:6px;border-radius:8px;background:#171717;color:var(--texto);border:1px solid var(--bronze);font-weight:700}
+.apresenta-lista{display:block}
+.alto-contraste{background:#000 !important;color:#ff0 !important}
